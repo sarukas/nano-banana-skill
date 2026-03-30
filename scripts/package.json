@@ -1,0 +1,10 @@
+{
+  "name": "nano-banana-skill",
+  "version": "1.0.0",
+  "description": "Generate and edit images using Google Gemini Nano Banana models",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "yargs": "^17.7.2"
+  }
+}
